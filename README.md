@@ -15,7 +15,7 @@ Juego clásico de la serpiente desarrollado en Python para ejecutarse en consola
 4. **Objetivo:** Alcanza las coordenadas de la comida para sumar **+10 puntos** por cada manzana.
 5. **Fin de la partida:** Pierdes si sales de los límites del tablero (`0` a `10` en `X` o `Y`). Al terminar, puedes decidir si otro jugador desea iniciar una nueva partida (`S/N`).
 
-## Estructuras de Datos Utilizadas
+Estructuras de Datos Utilizadas
 
 El proyecto implementa las tres estructuras principales de Python para gestionar el historial y los datos de los jugadores:
 
